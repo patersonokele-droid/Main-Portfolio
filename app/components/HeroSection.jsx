@@ -41,6 +41,16 @@ const projects = [
     tags: ['Next.JS', 'React'],
     href: 'https://brightedge-task-manager-tau.vercel.app/',
   },
+  {
+    title: 'Global Travel & Tourism Explorer',
+    // category: 'dashboard',
+    // label: 'Dashboard',
+    image: '/images/Atlas.png',
+    alt: ' Global Travel & Tourism Explorer',
+    description: 'App to explore countries, tourist attractions, stats, and weather.',
+    tags: ['Next.JS', 'React', "Tailwind"],
+    href: 'https://atlas-again.vercel.app/',
+  },
 ];
 
 const filters = [
